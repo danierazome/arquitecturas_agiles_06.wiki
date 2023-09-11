@@ -1,2 +1,0 @@
-
-# Experimento 1
